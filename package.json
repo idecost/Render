@@ -1,0 +1,4 @@
+{
+  "name": "etoha-proxy",
+  "scripts": { "start": "node proxy.js" }
+}
